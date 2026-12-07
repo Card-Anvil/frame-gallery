@@ -2,27 +2,27 @@
   "app": "card-anvil",
   "kind": "frame-gallery",
   "formatVersion": 1,
-  "generatedAt": "2026-12-06T15:34:27.440Z",
+  "generatedAt": "2026-12-07T16:02:59.718Z",
   "sources": [
     {
       "repository": "alex-taxiera/cardanvil-frames",
       "state": "ok",
       "indexUrl": "https://github.com/alex-taxiera/cardanvil-frames/releases/latest/download/frame-index.json",
-      "lastCheckedAt": "2026-12-06T15:34:27.440Z",
+      "lastCheckedAt": "2026-12-07T16:02:59.718Z",
       "consecutiveFailures": 0
     },
     {
       "repository": "AModSoul/cardanvil-frames-amodsoul",
       "state": "ok",
       "indexUrl": "https://github.com/AModSoul/cardanvil-frames-amodsoul/releases/latest/download/frame-index.json",
-      "lastCheckedAt": "2026-12-06T15:34:27.440Z",
+      "lastCheckedAt": "2026-12-07T16:02:59.718Z",
       "consecutiveFailures": 0
     },
     {
       "repository": "Card-Anvil/frame-template",
       "state": "ok",
       "indexUrl": "https://github.com/Card-Anvil/frame-template/releases/latest/download/frame-index.json",
-      "lastCheckedAt": "2026-12-06T15:34:27.440Z",
+      "lastCheckedAt": "2026-12-07T16:02:59.718Z",
       "consecutiveFailures": 0
     }
   ],
@@ -66,11 +66,50 @@
       "repository": "Card-Anvil/frame-template"
     },
     {
+      "id": "com.github.alex-taxiera.colorshifted",
+      "slug": "colorshifted",
+      "name": "Colorshifted",
+      "description": "Planar Chaos' colorshifted frame, converted from Investigamer's Proxyshop template.",
+      "version": "0.3.0",
+      "tags": [
+        "Colorshifted"
+      ],
+      "layouts": [
+        "normal",
+        "token"
+      ],
+      "canvas": {
+        "width": 3264,
+        "height": 4440
+      },
+      "author": {
+        "name": "Alex Taxiera"
+      },
+      "license": "CC-BY-4.0",
+      "contractVersion": "1.15",
+      "assetCount": 42,
+      "bundle": {
+        "file": "colorshifted-0.3.0.cardframe",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.3.0/colorshifted-0.3.0.cardframe",
+        "bytes": 138920937,
+        "sha256": "d7f5cc390690e0e3a136ed10aa082948d9aa78e09466e88660f96f4b31a9327f"
+      },
+      "preview": {
+        "file": "colorshifted-0.3.0.preview.jpeg",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.3.0/colorshifted-0.3.0.preview.jpeg",
+        "bytes": 991816,
+        "sha256": "985ceacce2d7cd07edaf0ea1abbfeb917add3a2b0c34c3b0be6bf82e2d3b057f",
+        "width": 1632,
+        "height": 2220
+      },
+      "repository": "alex-taxiera/cardanvil-frames"
+    },
+    {
       "id": "com.github.alex-taxiera.crimson-fang",
       "slug": "crimson-fang",
       "name": "Crimson Fang",
       "description": "The Crimson Vow showcase frame, adapted from Investigamer's Crimson Fang Proxyshop template.",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "tags": [
         "Showcase",
         "Innistrad Fang"
@@ -89,19 +128,99 @@
         "name": "Alex Taxiera"
       },
       "license": "CC-BY-4.0",
-      "contractVersion": "1.13",
-      "assetCount": 56,
+      "contractVersion": "1.15",
+      "assetCount": 55,
       "bundle": {
-        "file": "crimson-fang-0.2.0.cardframe",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.2.0/crimson-fang-0.2.0.cardframe",
-        "bytes": 98900457,
-        "sha256": "4a91432635559388982f33e45687e5e0264c31e541ba00d6f8fff348db9b7dc9"
+        "file": "crimson-fang-0.3.0.cardframe",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.3.0/crimson-fang-0.3.0.cardframe",
+        "bytes": 98835770,
+        "sha256": "0b28facf8b483ded24b3623451ec16eadfa8935781e23806627e7fa03c04a62d"
       },
       "preview": {
-        "file": "crimson-fang-0.2.0.preview.jpeg",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.2.0/crimson-fang-0.2.0.preview.jpeg",
+        "file": "crimson-fang-0.3.0.preview.jpeg",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.3.0/crimson-fang-0.3.0.preview.jpeg",
         "bytes": 972808,
         "sha256": "d8db49d5651c22107c3028241e0981efbeb3a0f4e5851a44e098a4688c9c3b1c",
+        "width": 1632,
+        "height": 2220
+      },
+      "repository": "alex-taxiera/cardanvil-frames"
+    },
+    {
+      "id": "com.github.alex-taxiera.double-feature",
+      "slug": "double-feature",
+      "name": "Double Feature",
+      "description": "The Innistrad: Double Feature showcase frame, converted from Investigamer's Proxyshop template.",
+      "version": "0.3.0",
+      "tags": [
+        "Showcase",
+        "Innistrad Double Feature"
+      ],
+      "layouts": [
+        "normal",
+        "token"
+      ],
+      "canvas": {
+        "width": 3264,
+        "height": 4440
+      },
+      "author": {
+        "name": "Alex Taxiera"
+      },
+      "license": "CC-BY-4.0",
+      "contractVersion": "1.15",
+      "assetCount": 37,
+      "bundle": {
+        "file": "double-feature-0.3.0.cardframe",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.3.0/double-feature-0.3.0.cardframe",
+        "bytes": 29844599,
+        "sha256": "7d06a604946c11e7cb797545f8ed3bf0de85ec18896b4d22ca265a56ec2e495d"
+      },
+      "preview": {
+        "file": "double-feature-0.3.0.preview.jpeg",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.3.0/double-feature-0.3.0.preview.jpeg",
+        "bytes": 866605,
+        "sha256": "1bf731bd17480a40dd13a1ee9408fecc6411fd2b66d1d79225fad18580eb2d82",
+        "width": 1632,
+        "height": 2220
+      },
+      "repository": "alex-taxiera/cardanvil-frames"
+    },
+    {
+      "id": "com.github.alex-taxiera.phyrexian",
+      "slug": "phyrexian",
+      "name": "Phyrexian",
+      "description": "The Phyrexian Secret Lair showcase frame, converted from Investigamer's Proxyshop template.",
+      "version": "0.3.0",
+      "tags": [
+        "Showcase",
+        "Phyrexian"
+      ],
+      "layouts": [
+        "normal",
+        "token"
+      ],
+      "canvas": {
+        "width": 3264,
+        "height": 4440
+      },
+      "author": {
+        "name": "Alex Taxiera"
+      },
+      "license": "CC-BY-4.0",
+      "contractVersion": "1.15",
+      "assetCount": 31,
+      "bundle": {
+        "file": "phyrexian-0.3.0.cardframe",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.3.0/phyrexian-0.3.0.cardframe",
+        "bytes": 107827099,
+        "sha256": "1189caa4fb860a7a001a6387e684d295c6920f5f77b8993677fe44e71c11f513"
+      },
+      "preview": {
+        "file": "phyrexian-0.3.0.preview.jpeg",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.3.0/phyrexian-0.3.0.preview.jpeg",
+        "bytes": 896949,
+        "sha256": "117cfd1842dc86697f9d3dc5d33fb8c6688b29dfce83a1693be1cff04407c87e",
         "width": 1632,
         "height": 2220
       },
@@ -150,7 +269,7 @@
       "slug": "expedition-33",
       "name": "Expedition 33",
       "description": "A custom frame inspired by Clair Obscur: Expedition 33. Assets made by TorskeRavn.",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "tags": [
         "Custom"
       ],
@@ -165,17 +284,17 @@
         "name": "Caalyx"
       },
       "license": "CC-BY-4.0",
-      "contractVersion": "1.13",
+      "contractVersion": "1.15",
       "assetCount": 13,
       "bundle": {
-        "file": "expedition-33-0.2.0.cardframe",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.2.0/expedition-33-0.2.0.cardframe",
+        "file": "expedition-33-0.3.0.cardframe",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.3.0/expedition-33-0.3.0.cardframe",
         "bytes": 77073874,
-        "sha256": "3b3ddebfc0a6ca9e6ecde0ccc4e9dbf1630de627439cea8f86141e9162b71df7"
+        "sha256": "8e445e8c1e753c967e066d7d01a17d290f5c4e8e5a7d6fb7f45167589b67dac1"
       },
       "preview": {
-        "file": "expedition-33-0.2.0.preview.png",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.2.0/expedition-33-0.2.0.preview.png",
+        "file": "expedition-33-0.3.0.preview.png",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.3.0/expedition-33-0.3.0.preview.png",
         "bytes": 21702244,
         "sha256": "347da7a70fe7b38bbfcb8b50ac3caaa98df09fc62ee4f7087449e95ee27363b4",
         "width": 2976,
