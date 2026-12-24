@@ -2,27 +2,27 @@
   "app": "card-anvil",
   "kind": "frame-gallery",
   "formatVersion": 1,
-  "generatedAt": "2026-12-22T00:04:19.668Z",
+  "generatedAt": "2026-12-24T14:04:03.839Z",
   "sources": [
     {
       "repository": "alex-taxiera/cardanvil-frames",
       "state": "ok",
       "indexUrl": "https://github.com/alex-taxiera/cardanvil-frames/releases/latest/download/frame-index.json",
-      "lastCheckedAt": "2026-12-22T00:04:19.668Z",
+      "lastCheckedAt": "2026-12-24T14:04:03.839Z",
       "consecutiveFailures": 0
     },
     {
       "repository": "AModSoul/cardanvil-frames-amodsoul",
       "state": "ok",
       "indexUrl": "https://github.com/AModSoul/cardanvil-frames-amodsoul/releases/latest/download/frame-index.json",
-      "lastCheckedAt": "2026-12-22T00:04:19.668Z",
+      "lastCheckedAt": "2026-12-24T14:04:03.839Z",
       "consecutiveFailures": 0
     },
     {
       "repository": "Card-Anvil/frame-template",
       "state": "ok",
       "indexUrl": "https://github.com/Card-Anvil/frame-template/releases/latest/download/frame-index.json",
-      "lastCheckedAt": "2026-12-22T00:04:19.668Z",
+      "lastCheckedAt": "2026-12-24T14:04:03.839Z",
       "consecutiveFailures": 0
     }
   ],
@@ -66,11 +66,92 @@
       "repository": "Card-Anvil/frame-template"
     },
     {
+      "id": "com.github.alex-taxiera.art-deco",
+      "slug": "art-deco",
+      "name": "Art Deco",
+      "description": "A clean Art Deco showcase frame, converted from WarpDandy's Proxyshop template.",
+      "version": "0.6.0",
+      "tags": [
+        "Showcase",
+        "Art Deco"
+      ],
+      "layouts": [
+        "normal",
+        "token"
+      ],
+      "canvas": {
+        "width": 3264,
+        "height": 4440
+      },
+      "author": {
+        "name": "Caalyx"
+      },
+      "license": "MPL-2.0",
+      "contractVersion": "1.29",
+      "assetCount": 32,
+      "bundle": {
+        "file": "art-deco-0.6.0.cardframe",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.6.0/art-deco-0.6.0.cardframe",
+        "bytes": 27450525,
+        "sha256": "da63680411b24229a14241250f6c92eaa4745a0548960b3a2383619c07927d7b"
+      },
+      "preview": {
+        "file": "art-deco-0.6.0.preview.jpeg",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.6.0/art-deco-0.6.0.preview.jpeg",
+        "bytes": 646889,
+        "sha256": "3737830a711a1750b0b4978269ba5243734f0ec0bf1c268250c453256f9140b6",
+        "width": 1632,
+        "height": 2220
+      },
+      "repository": "alex-taxiera/cardanvil-frames"
+    },
+    {
+      "id": "com.github.alex-taxiera.battle-for-zendikar-expedition",
+      "slug": "battle-for-zendikar-expedition",
+      "name": "Battle for Zendikar Expedition",
+      "description": "Battle for Zendikar's Expedition frame, converted from WarpDandy's Proxyshop template.",
+      "version": "0.6.0",
+      "tags": [
+        "Showcase",
+        "Battle for Zendikar",
+        "Expedition"
+      ],
+      "layouts": [
+        "normal",
+        "token"
+      ],
+      "canvas": {
+        "width": 3264,
+        "height": 4440
+      },
+      "author": {
+        "name": "Caalyx"
+      },
+      "license": "MPL-2.0",
+      "contractVersion": "1.29",
+      "assetCount": 22,
+      "bundle": {
+        "file": "battle-for-zendikar-expedition-0.6.0.cardframe",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.6.0/battle-for-zendikar-expedition-0.6.0.cardframe",
+        "bytes": 29920595,
+        "sha256": "8ee40df385b5bd5a8b8545b58bcc4635532f77638c433164007042c97bd08ad5"
+      },
+      "preview": {
+        "file": "battle-for-zendikar-expedition-0.6.0.preview.jpeg",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.6.0/battle-for-zendikar-expedition-0.6.0.preview.jpeg",
+        "bytes": 478896,
+        "sha256": "e5448eb7101e6c6fb17fb818b82ee7b8bf2cb8e5b436d83a290efd98452aa3a1",
+        "width": 1632,
+        "height": 2220
+      },
+      "repository": "alex-taxiera/cardanvil-frames"
+    },
+    {
       "id": "com.github.alex-taxiera.colorshifted",
       "slug": "colorshifted",
       "name": "Colorshifted",
       "description": "Planar Chaos' colorshifted frame, converted from Investigamer's Proxyshop template.",
-      "version": "0.5.2",
+      "version": "0.6.0",
       "tags": [
         "Colorshifted"
       ],
@@ -86,17 +167,17 @@
         "name": "Caalyx"
       },
       "license": "CC-BY-4.0",
-      "contractVersion": "1.20",
+      "contractVersion": "1.29",
       "assetCount": 42,
       "bundle": {
-        "file": "colorshifted-0.5.2.cardframe",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.5.2/colorshifted-0.5.2.cardframe",
-        "bytes": 138920960,
-        "sha256": "cd9e633c6c735484a76b150ead5025f191d06d344fdd28a38b939d8f350fd252"
+        "file": "colorshifted-0.6.0.cardframe",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.6.0/colorshifted-0.6.0.cardframe",
+        "bytes": 138103968,
+        "sha256": "812de95c97e48885801a09650f33dba4b06ab586e6d54495048972b6fc22cb79"
       },
       "preview": {
-        "file": "colorshifted-0.5.2.preview.jpeg",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.5.2/colorshifted-0.5.2.preview.jpeg",
+        "file": "colorshifted-0.6.0.preview.jpeg",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.6.0/colorshifted-0.6.0.preview.jpeg",
         "bytes": 991816,
         "sha256": "985ceacce2d7cd07edaf0ea1abbfeb917add3a2b0c34c3b0be6bf82e2d3b057f",
         "width": 1632,
@@ -109,7 +190,7 @@
       "slug": "crimson-fang",
       "name": "Crimson Fang",
       "description": "The Crimson Vow showcase frame, adapted from Investigamer's Crimson Fang Proxyshop template.",
-      "version": "0.5.2",
+      "version": "0.6.0",
       "tags": [
         "Showcase",
         "Innistrad Fang"
@@ -128,17 +209,17 @@
         "name": "Caalyx"
       },
       "license": "CC-BY-4.0",
-      "contractVersion": "1.20",
+      "contractVersion": "1.29",
       "assetCount": 55,
       "bundle": {
-        "file": "crimson-fang-0.5.2.cardframe",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.5.2/crimson-fang-0.5.2.cardframe",
-        "bytes": 98835782,
-        "sha256": "78530c60780f1abd6647d45d8920c4b99e8ab90a5cbbac952f3be35c172b4939"
+        "file": "crimson-fang-0.6.0.cardframe",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.6.0/crimson-fang-0.6.0.cardframe",
+        "bytes": 98835781,
+        "sha256": "b45987c69b26db2f4f6b6e411790d7b132f5b9cc002bbbb52f339ab723219944"
       },
       "preview": {
-        "file": "crimson-fang-0.5.2.preview.jpeg",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.5.2/crimson-fang-0.5.2.preview.jpeg",
+        "file": "crimson-fang-0.6.0.preview.jpeg",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.6.0/crimson-fang-0.6.0.preview.jpeg",
         "bytes": 972808,
         "sha256": "d8db49d5651c22107c3028241e0981efbeb3a0f4e5851a44e098a4688c9c3b1c",
         "width": 1632,
@@ -151,7 +232,7 @@
       "slug": "double-feature",
       "name": "Double Feature",
       "description": "The Innistrad: Double Feature showcase frame, converted from Investigamer's Proxyshop template.",
-      "version": "0.5.2",
+      "version": "0.6.0",
       "tags": [
         "Showcase",
         "Innistrad Double Feature"
@@ -168,17 +249,17 @@
         "name": "Caalyx"
       },
       "license": "CC-BY-4.0",
-      "contractVersion": "1.20",
-      "assetCount": 37,
+      "contractVersion": "1.29",
+      "assetCount": 42,
       "bundle": {
-        "file": "double-feature-0.5.2.cardframe",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.5.2/double-feature-0.5.2.cardframe",
-        "bytes": 29844621,
-        "sha256": "829ac5613f12d7faf8f268b39313889618cf1561b7cfa1b57f461211a49266d7"
+        "file": "double-feature-0.6.0.cardframe",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.6.0/double-feature-0.6.0.cardframe",
+        "bytes": 46289133,
+        "sha256": "da2d6a8bbba6e098dbc94902153909e703cd7613c993fe4b7cd0c247ab61579d"
       },
       "preview": {
-        "file": "double-feature-0.5.2.preview.jpeg",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.5.2/double-feature-0.5.2.preview.jpeg",
+        "file": "double-feature-0.6.0.preview.jpeg",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.6.0/double-feature-0.6.0.preview.jpeg",
         "bytes": 866605,
         "sha256": "1bf731bd17480a40dd13a1ee9408fecc6411fd2b66d1d79225fad18580eb2d82",
         "width": 1632,
@@ -191,7 +272,7 @@
       "slug": "etched",
       "name": "Etched",
       "description": "Commander Legends' etched showcase, converted from the Proxyshop template by Warpdandy, Kyle of CC and Investigamer.",
-      "version": "0.5.2",
+      "version": "0.6.0",
       "tags": [
         "Showcase",
         "Etched"
@@ -208,19 +289,264 @@
         "name": "Caalyx"
       },
       "license": "CC-BY-4.0",
-      "contractVersion": "1.20",
+      "contractVersion": "1.29",
       "assetCount": 37,
       "bundle": {
-        "file": "etched-0.5.2.cardframe",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.5.2/etched-0.5.2.cardframe",
-        "bytes": 19749648,
-        "sha256": "1011f27e5df01c964a7d8ef71d274eee93468cfa39784b938fc825b244f825eb"
+        "file": "etched-0.6.0.cardframe",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.6.0/etched-0.6.0.cardframe",
+        "bytes": 19828966,
+        "sha256": "9efb24d84caa7cc6835a434eb78bb504287ffaef137fb67487d2849a0de083ef"
       },
       "preview": {
-        "file": "etched-0.5.2.preview.jpeg",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.5.2/etched-0.5.2.preview.jpeg",
+        "file": "etched-0.6.0.preview.jpeg",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.6.0/etched-0.6.0.preview.jpeg",
         "bytes": 801009,
         "sha256": "42e6935cd379c32cf8cdfc4daa78e4cdbde75eb0067f374d245a13cf5df87bc3",
+        "width": 1632,
+        "height": 2220
+      },
+      "repository": "alex-taxiera/cardanvil-frames"
+    },
+    {
+      "id": "com.github.alex-taxiera.golden-age",
+      "slug": "golden-age",
+      "name": "Golden Age",
+      "description": "A gilded Art Deco showcase frame with an optional full-art style, converted from WarpDandy's Proxyshop templates.",
+      "version": "0.6.0",
+      "tags": [
+        "Showcase",
+        "Art Deco",
+        "Full Art"
+      ],
+      "layouts": [
+        "normal",
+        "token"
+      ],
+      "canvas": {
+        "width": 3264,
+        "height": 4440
+      },
+      "author": {
+        "name": "Caalyx"
+      },
+      "license": "MPL-2.0",
+      "contractVersion": "1.29",
+      "assetCount": 41,
+      "bundle": {
+        "file": "golden-age-0.6.0.cardframe",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.6.0/golden-age-0.6.0.cardframe",
+        "bytes": 65736470,
+        "sha256": "2c2b1b57a74af79af908f2bc14dd59725ec1f464db45ea8a1c081ad44c864cbc"
+      },
+      "preview": {
+        "file": "golden-age-0.6.0.preview.jpeg",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.6.0/golden-age-0.6.0.preview.jpeg",
+        "bytes": 668726,
+        "sha256": "64e805a5f165cc0bb82c4bd30ff93338159ff1f9d7b3d1e7f88d4bbe5d8ebc7c",
+        "width": 1632,
+        "height": 2220
+      },
+      "repository": "alex-taxiera/cardanvil-frames"
+    },
+    {
+      "id": "com.github.alex-taxiera.invention",
+      "slug": "invention",
+      "name": "Invention",
+      "description": "Kaladesh's Masterpiece Series: Inventions frame in bronze or silver, converted from the Proxyshop template.",
+      "version": "0.6.0",
+      "tags": [
+        "Showcase",
+        "Kaladesh",
+        "Masterpiece"
+      ],
+      "layouts": [
+        "normal",
+        "token"
+      ],
+      "canvas": {
+        "width": 3264,
+        "height": 4440
+      },
+      "author": {
+        "name": "Caalyx"
+      },
+      "license": "MPL-2.0",
+      "contractVersion": "1.29",
+      "assetCount": 38,
+      "bundle": {
+        "file": "invention-0.6.0.cardframe",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.6.0/invention-0.6.0.cardframe",
+        "bytes": 95008376,
+        "sha256": "1dc43aad2fcc7457f15874670387a90133a3f5fcea4dffb95c06f683a3271c27"
+      },
+      "preview": {
+        "file": "invention-0.6.0.preview.jpeg",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.6.0/invention-0.6.0.preview.jpeg",
+        "bytes": 626626,
+        "sha256": "bc664a260a87158c2e33e26c612d5a1d56ddc04f93d0ecf57e3abab4b12f41cd",
+        "width": 1632,
+        "height": 2220
+      },
+      "repository": "alex-taxiera/cardanvil-frames"
+    },
+    {
+      "id": "com.github.alex-taxiera.kaldheim",
+      "slug": "kaldheim",
+      "name": "Kaldheim",
+      "description": "Kaldheim's Viking showcase frame, converted from FeuerAmeise and Investigamer's Proxyshop template.",
+      "version": "0.6.0",
+      "tags": [
+        "Showcase",
+        "Kaldheim"
+      ],
+      "layouts": [
+        "normal",
+        "token"
+      ],
+      "canvas": {
+        "width": 3264,
+        "height": 4440
+      },
+      "author": {
+        "name": "Caalyx"
+      },
+      "license": "MPL-2.0",
+      "contractVersion": "1.29",
+      "assetCount": 32,
+      "bundle": {
+        "file": "kaldheim-0.6.0.cardframe",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.6.0/kaldheim-0.6.0.cardframe",
+        "bytes": 117848477,
+        "sha256": "b39141ef5474374d59466802990eb46ed189619801184ec44891323437c3c745"
+      },
+      "preview": {
+        "file": "kaldheim-0.6.0.preview.jpeg",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.6.0/kaldheim-0.6.0.preview.jpeg",
+        "bytes": 782669,
+        "sha256": "ce0af7b83ec1a9822d56c6b1e294eadf431e6d161a10b26f3681439631adceb9",
+        "width": 1632,
+        "height": 2220
+      },
+      "repository": "alex-taxiera/cardanvil-frames"
+    },
+    {
+      "id": "com.github.alex-taxiera.mystical-archive",
+      "slug": "mystical-archive",
+      "name": "Mystical Archive",
+      "description": "Strixhaven's Mystical Archive showcase frame, converted from WarpDandy's Proxyshop template.",
+      "version": "0.6.0",
+      "tags": [
+        "Showcase",
+        "Strixhaven",
+        "Mystical Archive"
+      ],
+      "layouts": [
+        "normal",
+        "token"
+      ],
+      "canvas": {
+        "width": 3264,
+        "height": 4440
+      },
+      "author": {
+        "name": "Caalyx"
+      },
+      "license": "MPL-2.0",
+      "contractVersion": "1.29",
+      "assetCount": 16,
+      "bundle": {
+        "file": "mystical-archive-0.6.0.cardframe",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.6.0/mystical-archive-0.6.0.cardframe",
+        "bytes": 72845613,
+        "sha256": "77dc2d6eb046da087e9a78499284fbab292d464a9c30048eea0b1a4b1a5a0a93"
+      },
+      "preview": {
+        "file": "mystical-archive-0.6.0.preview.jpeg",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.6.0/mystical-archive-0.6.0.preview.jpeg",
+        "bytes": 969062,
+        "sha256": "162bd88c4e952abc6232d43dc6a9cb24a1accf7d2b14331bbf1a4568d15a585b",
+        "width": 1632,
+        "height": 2220
+      },
+      "repository": "alex-taxiera/cardanvil-frames"
+    },
+    {
+      "id": "com.github.alex-taxiera.neon-extended",
+      "slug": "neon-extended",
+      "name": "Neon Extended",
+      "description": "A glowing neon-outline extended-art frame, converted from WarpDandy's Proxyshop template.",
+      "version": "0.6.0",
+      "tags": [
+        "Showcase",
+        "Extended Art",
+        "Neon"
+      ],
+      "layouts": [
+        "normal",
+        "token"
+      ],
+      "canvas": {
+        "width": 3264,
+        "height": 4440
+      },
+      "author": {
+        "name": "Caalyx"
+      },
+      "license": "MPL-2.0",
+      "contractVersion": "1.29",
+      "assetCount": 26,
+      "bundle": {
+        "file": "neon-extended-0.6.0.cardframe",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.6.0/neon-extended-0.6.0.cardframe",
+        "bytes": 10807150,
+        "sha256": "cb734fd0b9361a2960c12f5a3a0c7613ec723c873b31143e9ed667058b3dfb5f"
+      },
+      "preview": {
+        "file": "neon-extended-0.6.0.preview.jpeg",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.6.0/neon-extended-0.6.0.preview.jpeg",
+        "bytes": 635310,
+        "sha256": "30339c4eacbf523a16b9e489a488b432b6d4a18140f4ae1c5eaee0cf14df0637",
+        "width": 1632,
+        "height": 2220
+      },
+      "repository": "alex-taxiera/cardanvil-frames"
+    },
+    {
+      "id": "com.github.alex-taxiera.ninja",
+      "slug": "ninja",
+      "name": "Ninja",
+      "description": "Kamigawa: Neon Dynasty's Ninja showcase frame with an optional glitch style, converted from WarpDandy's Proxyshop templates.",
+      "version": "0.6.0",
+      "tags": [
+        "Showcase",
+        "Kamigawa",
+        "Neon Dynasty"
+      ],
+      "layouts": [
+        "normal",
+        "token"
+      ],
+      "canvas": {
+        "width": 3264,
+        "height": 4440
+      },
+      "author": {
+        "name": "Caalyx"
+      },
+      "license": "MPL-2.0",
+      "contractVersion": "1.29",
+      "assetCount": 52,
+      "bundle": {
+        "file": "ninja-0.6.0.cardframe",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.6.0/ninja-0.6.0.cardframe",
+        "bytes": 72234613,
+        "sha256": "a4ac975ba2eab20cff84234ce48a061f1dbb4baadce33499d3dedae250432dc9"
+      },
+      "preview": {
+        "file": "ninja-0.6.0.preview.jpeg",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.6.0/ninja-0.6.0.preview.jpeg",
+        "bytes": 630251,
+        "sha256": "5e4b6eab9af324b7f35eb370dc20c021ddd62f7a785a0d233f52f77557fb156b",
         "width": 1632,
         "height": 2220
       },
@@ -231,7 +557,7 @@
       "slug": "phyrexian",
       "name": "Phyrexian",
       "description": "The Phyrexian Secret Lair showcase frame, converted from Investigamer's Proxyshop template.",
-      "version": "0.5.2",
+      "version": "0.6.0",
       "tags": [
         "Showcase",
         "Phyrexian"
@@ -248,19 +574,141 @@
         "name": "Caalyx"
       },
       "license": "CC-BY-4.0",
-      "contractVersion": "1.20",
+      "contractVersion": "1.29",
       "assetCount": 31,
       "bundle": {
-        "file": "phyrexian-0.5.2.cardframe",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.5.2/phyrexian-0.5.2.cardframe",
-        "bytes": 107827111,
-        "sha256": "e9c1f04b1d08b07e8cfa37d3e90fcc5ae4626da65f08e28bd69e191d37dfaad2"
+        "file": "phyrexian-0.6.0.cardframe",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.6.0/phyrexian-0.6.0.cardframe",
+        "bytes": 107827109,
+        "sha256": "8da2d33c0c3083393f1c0ab8093016e313e8dcd17e9cecfc75bc8cf2ea3c16bd"
       },
       "preview": {
-        "file": "phyrexian-0.5.2.preview.jpeg",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.5.2/phyrexian-0.5.2.preview.jpeg",
+        "file": "phyrexian-0.6.0.preview.jpeg",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.6.0/phyrexian-0.6.0.preview.jpeg",
         "bytes": 896949,
         "sha256": "117cfd1842dc86697f9d3dc5d33fb8c6688b29dfce83a1693be1cff04407c87e",
+        "width": 1632,
+        "height": 2220
+      },
+      "repository": "alex-taxiera/cardanvil-frames"
+    },
+    {
+      "id": "com.github.alex-taxiera.samurai",
+      "slug": "samurai",
+      "name": "Samurai",
+      "description": "Kamigawa: Neon Dynasty's Samurai showcase frame, converted from WarpDandy's Proxyshop template.",
+      "version": "0.6.0",
+      "tags": [
+        "Showcase",
+        "Kamigawa",
+        "Neon Dynasty"
+      ],
+      "layouts": [
+        "normal",
+        "token"
+      ],
+      "canvas": {
+        "width": 3264,
+        "height": 4440
+      },
+      "author": {
+        "name": "Caalyx"
+      },
+      "license": "MPL-2.0",
+      "contractVersion": "1.29",
+      "assetCount": 29,
+      "bundle": {
+        "file": "samurai-0.6.0.cardframe",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.6.0/samurai-0.6.0.cardframe",
+        "bytes": 29625754,
+        "sha256": "f4be5af2b8c7de78599ede4c91606d243d2aec69c35e060467c67a535f696702"
+      },
+      "preview": {
+        "file": "samurai-0.6.0.preview.jpeg",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.6.0/samurai-0.6.0.preview.jpeg",
+        "bytes": 621196,
+        "sha256": "0c688c398720c8e3b815ca1198b8270bdf990722a722f8c65b6dac1788f0b5c8",
+        "width": 1632,
+        "height": 2220
+      },
+      "repository": "alex-taxiera/cardanvil-frames"
+    },
+    {
+      "id": "com.github.alex-taxiera.sketch",
+      "slug": "sketch",
+      "name": "Sketch",
+      "description": "Modern Horizons 2's Sketch showcase frame, converted from Nelynes and Investigamer's Proxyshop template.",
+      "version": "0.6.0",
+      "tags": [
+        "Showcase",
+        "Modern Horizons 2",
+        "Sketch"
+      ],
+      "layouts": [
+        "normal",
+        "token"
+      ],
+      "canvas": {
+        "width": 3264,
+        "height": 4440
+      },
+      "author": {
+        "name": "Caalyx"
+      },
+      "license": "MPL-2.0",
+      "contractVersion": "1.29",
+      "assetCount": 33,
+      "bundle": {
+        "file": "sketch-0.6.0.cardframe",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.6.0/sketch-0.6.0.cardframe",
+        "bytes": 65245130,
+        "sha256": "216cf885374fd0d2fa4b1b4fe89b7931d67a07c85e3c1def2ecc4e66bc4cee5e"
+      },
+      "preview": {
+        "file": "sketch-0.6.0.preview.jpeg",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.6.0/sketch-0.6.0.preview.jpeg",
+        "bytes": 771231,
+        "sha256": "3f5c534fd1e3d53c0e9013e0d6a83588ef8fb8505264816f0ffc766fb29618dc",
+        "width": 1632,
+        "height": 2220
+      },
+      "repository": "alex-taxiera/cardanvil-frames"
+    },
+    {
+      "id": "com.github.alex-taxiera.skyscraper",
+      "slug": "skyscraper",
+      "name": "Skyscraper",
+      "description": "Streets of New Capenna's Skyscraper showcase frame, converted from WarpDandy's Proxyshop template.",
+      "version": "0.6.0",
+      "tags": [
+        "Showcase",
+        "Streets of New Capenna"
+      ],
+      "layouts": [
+        "normal",
+        "token"
+      ],
+      "canvas": {
+        "width": 3264,
+        "height": 4440
+      },
+      "author": {
+        "name": "Caalyx"
+      },
+      "license": "MPL-2.0",
+      "contractVersion": "1.29",
+      "assetCount": 23,
+      "bundle": {
+        "file": "skyscraper-0.6.0.cardframe",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.6.0/skyscraper-0.6.0.cardframe",
+        "bytes": 36184639,
+        "sha256": "707b19662f276c83d7fb0e6014a6466dbf47f75c0d11bbe171ffd328c3d69a14"
+      },
+      "preview": {
+        "file": "skyscraper-0.6.0.preview.jpeg",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.6.0/skyscraper-0.6.0.preview.jpeg",
+        "bytes": 593303,
+        "sha256": "5ce7d55419229ddaf00fd7dd96fb5883bab3dc84269329fd4fce54625f9a61c6",
         "width": 1632,
         "height": 2220
       },
@@ -271,7 +719,7 @@
       "slug": "stardew-valley",
       "name": "Stardew Valley",
       "description": "The Stardew Valley Secret lair showcase frame. Font: \"Stardew Valley\" by RRDome.",
-      "version": "0.5.2",
+      "version": "0.6.0",
       "tags": [
         "Showcase",
         "Stardew Valley"
@@ -288,19 +736,60 @@
         "name": "Caalyx"
       },
       "license": "CC-BY-4.0",
-      "contractVersion": "1.20",
+      "contractVersion": "1.29",
       "assetCount": 12,
       "bundle": {
-        "file": "stardew-valley-0.5.2.cardframe",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.5.2/stardew-valley-0.5.2.cardframe",
-        "bytes": 529995,
-        "sha256": "927d0937b8203217ec66cb6c0e756a3549021b6abeac17c6aad0a2858b8c430f"
+        "file": "stardew-valley-0.6.0.cardframe",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.6.0/stardew-valley-0.6.0.cardframe",
+        "bytes": 529991,
+        "sha256": "342fc3e8cd7c86a5b82fd77a9ef7ee712b98fc6b64d5ae4c0735de705aaa8400"
       },
       "preview": {
-        "file": "stardew-valley-0.5.2.preview.jpeg",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.5.2/stardew-valley-0.5.2.preview.jpeg",
+        "file": "stardew-valley-0.6.0.preview.jpeg",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.6.0/stardew-valley-0.6.0.preview.jpeg",
         "bytes": 305362,
         "sha256": "d75f1dca76d4a7887618e9388300ebef7e836d2c09ae6d4ce242b0885efb8a3a",
+        "width": 1632,
+        "height": 2220
+      },
+      "repository": "alex-taxiera/cardanvil-frames"
+    },
+    {
+      "id": "com.github.alex-taxiera.tardis",
+      "slug": "tardis",
+      "name": "Tardis",
+      "description": "Doctor Who's TARDIS showcase frame, converted from WarpDandy's Proxyshop template.",
+      "version": "0.6.0",
+      "tags": [
+        "Showcase",
+        "Doctor Who",
+        "Universes Beyond"
+      ],
+      "layouts": [
+        "normal",
+        "token"
+      ],
+      "canvas": {
+        "width": 3264,
+        "height": 4440
+      },
+      "author": {
+        "name": "Caalyx"
+      },
+      "license": "MPL-2.0",
+      "contractVersion": "1.29",
+      "assetCount": 21,
+      "bundle": {
+        "file": "tardis-0.6.0.cardframe",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.6.0/tardis-0.6.0.cardframe",
+        "bytes": 15968620,
+        "sha256": "591c6400cf298448527f25181e97a3cbb4f12edd2177ead936008b2bf048f95c"
+      },
+      "preview": {
+        "file": "tardis-0.6.0.preview.jpeg",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.6.0/tardis-0.6.0.preview.jpeg",
+        "bytes": 713544,
+        "sha256": "de9cfae672a56299b206b5a66cd298a584d4fac77deba6159d8e0197ecdb5e52",
         "width": 1632,
         "height": 2220
       },
@@ -349,7 +838,7 @@
       "slug": "expedition-33",
       "name": "Expedition 33",
       "description": "A custom frame inspired by Clair Obscur: Expedition 33. Assets made by TorskeRavn.",
-      "version": "0.5.2",
+      "version": "0.6.0",
       "tags": [
         "Custom"
       ],
@@ -364,17 +853,17 @@
         "name": "Caalyx"
       },
       "license": "CC-BY-4.0",
-      "contractVersion": "1.20",
+      "contractVersion": "1.29",
       "assetCount": 13,
       "bundle": {
-        "file": "expedition-33-0.5.2.cardframe",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.5.2/expedition-33-0.5.2.cardframe",
-        "bytes": 77073876,
-        "sha256": "0e47b992e882343d37b767f3c0e577d9c6fd3bee1293b5abc3cc2bbc39f6ba7b"
+        "file": "expedition-33-0.6.0.cardframe",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.6.0/expedition-33-0.6.0.cardframe",
+        "bytes": 77073873,
+        "sha256": "f83d838aa88d21d09bf3a3e968362830f0d41e3eb52cc66b32c0e6da36229295"
       },
       "preview": {
-        "file": "expedition-33-0.5.2.preview.png",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.5.2/expedition-33-0.5.2.preview.png",
+        "file": "expedition-33-0.6.0.preview.png",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.6.0/expedition-33-0.6.0.preview.png",
         "bytes": 21702244,
         "sha256": "347da7a70fe7b38bbfcb8b50ac3caaa98df09fc62ee4f7087449e95ee27363b4",
         "width": 2976,
