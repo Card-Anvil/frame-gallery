@@ -2,27 +2,27 @@
   "app": "card-anvil",
   "kind": "frame-gallery",
   "formatVersion": 1,
-  "generatedAt": "2026-12-25T06:24:40.443Z",
+  "generatedAt": "2026-12-26T15:24:42.024Z",
   "sources": [
     {
       "repository": "alex-taxiera/cardanvil-frames",
       "state": "ok",
       "indexUrl": "https://github.com/alex-taxiera/cardanvil-frames/releases/latest/download/frame-index.json",
-      "lastCheckedAt": "2026-12-25T06:24:40.443Z",
+      "lastCheckedAt": "2026-12-26T15:24:42.024Z",
       "consecutiveFailures": 0
     },
     {
       "repository": "AModSoul/cardanvil-frames-amodsoul",
       "state": "ok",
       "indexUrl": "https://github.com/AModSoul/cardanvil-frames-amodsoul/releases/latest/download/frame-index.json",
-      "lastCheckedAt": "2026-12-25T06:24:40.443Z",
+      "lastCheckedAt": "2026-12-26T15:24:42.024Z",
       "consecutiveFailures": 0
     },
     {
       "repository": "Card-Anvil/frame-template",
       "state": "ok",
       "indexUrl": "https://github.com/Card-Anvil/frame-template/releases/latest/download/frame-index.json",
-      "lastCheckedAt": "2026-12-25T06:24:40.443Z",
+      "lastCheckedAt": "2026-12-26T15:24:42.024Z",
       "consecutiveFailures": 0
     }
   ],
@@ -70,7 +70,7 @@
       "slug": "art-deco",
       "name": "Art Deco",
       "description": "A clean Art Deco showcase frame, converted from WarpDandy's Proxyshop template.",
-      "version": "0.7.1",
+      "version": "0.7.2",
       "tags": [
         "Showcase",
         "Art Deco"
@@ -90,14 +90,14 @@
       "contractVersion": "1.29",
       "assetCount": 32,
       "bundle": {
-        "file": "art-deco-0.7.1.cardframe",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.1/art-deco-0.7.1.cardframe",
+        "file": "art-deco-0.7.2.cardframe",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.2/art-deco-0.7.2.cardframe",
         "bytes": 27450526,
-        "sha256": "8fb66994e5cea5a91737b07be61531b372e3d0a99c10d00acd13b38d5973b9d3"
+        "sha256": "36b2fea3e99f944a61672902a87acb1d34a74e51130fcf81e9c54eca79bf00f4"
       },
       "preview": {
-        "file": "art-deco-0.7.1.preview.jpeg",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.1/art-deco-0.7.1.preview.jpeg",
+        "file": "art-deco-0.7.2.preview.jpeg",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.2/art-deco-0.7.2.preview.jpeg",
         "bytes": 646889,
         "sha256": "3737830a711a1750b0b4978269ba5243734f0ec0bf1c268250c453256f9140b6",
         "width": 1632,
@@ -110,7 +110,7 @@
       "slug": "battle-for-zendikar-expedition",
       "name": "Battle for Zendikar Expedition",
       "description": "Battle for Zendikar's Expedition frame, converted from WarpDandy's Proxyshop template.",
-      "version": "0.7.1",
+      "version": "0.7.2",
       "tags": [
         "Showcase",
         "Battle for Zendikar",
@@ -131,14 +131,14 @@
       "contractVersion": "1.29",
       "assetCount": 22,
       "bundle": {
-        "file": "battle-for-zendikar-expedition-0.7.1.cardframe",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.1/battle-for-zendikar-expedition-0.7.1.cardframe",
-        "bytes": 29920597,
-        "sha256": "6a13d087fbf5c4ae974b47c5abc884a2e29c24f989d9e204044839b254a6b2e6"
+        "file": "battle-for-zendikar-expedition-0.7.2.cardframe",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.2/battle-for-zendikar-expedition-0.7.2.cardframe",
+        "bytes": 29920596,
+        "sha256": "7422fbeb586e56669083e29e2ad7e5610b40778af142cb7a8ed368f19f94f071"
       },
       "preview": {
-        "file": "battle-for-zendikar-expedition-0.7.1.preview.jpeg",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.1/battle-for-zendikar-expedition-0.7.1.preview.jpeg",
+        "file": "battle-for-zendikar-expedition-0.7.2.preview.jpeg",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.2/battle-for-zendikar-expedition-0.7.2.preview.jpeg",
         "bytes": 478896,
         "sha256": "e5448eb7101e6c6fb17fb818b82ee7b8bf2cb8e5b436d83a290efd98452aa3a1",
         "width": 1632,
@@ -151,7 +151,7 @@
       "slug": "chilli-token",
       "name": "Chilli Token",
       "description": "A full-art token frame with a text box that fits its text, converted from Chilli Axe's Proxyshop template.",
-      "version": "0.7.1",
+      "version": "0.7.2",
       "tags": [
         "Custom",
         "Token",
@@ -171,14 +171,14 @@
       "contractVersion": "1.29",
       "assetCount": 24,
       "bundle": {
-        "file": "chilli-token-0.7.1.cardframe",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.1/chilli-token-0.7.1.cardframe",
+        "file": "chilli-token-0.7.2.cardframe",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.2/chilli-token-0.7.2.cardframe",
         "bytes": 3126595,
-        "sha256": "f0c22b3cd8d929735ea2b90e45e100298b66da0677df0c5a9d9554258397cdb4"
+        "sha256": "10c09a3b51d0e2350f217eceeb6656eec0946864cbf12e8d9f1f63ff5c98a64a"
       },
       "preview": {
-        "file": "chilli-token-0.7.1.preview.jpeg",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.1/chilli-token-0.7.1.preview.jpeg",
+        "file": "chilli-token-0.7.2.preview.jpeg",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.2/chilli-token-0.7.2.preview.jpeg",
         "bytes": 524769,
         "sha256": "0914a8237e80700ad342a27dd06978111124decf49cb02f8f067d97d5f169de6",
         "width": 1632,
@@ -191,7 +191,7 @@
       "slug": "colorshifted",
       "name": "Colorshifted",
       "description": "Planar Chaos' colorshifted frame, converted from Investigamer's Proxyshop template.",
-      "version": "0.7.1",
+      "version": "0.7.2",
       "tags": [
         "Colorshifted"
       ],
@@ -210,14 +210,14 @@
       "contractVersion": "1.29",
       "assetCount": 42,
       "bundle": {
-        "file": "colorshifted-0.7.1.cardframe",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.1/colorshifted-0.7.1.cardframe",
+        "file": "colorshifted-0.7.2.cardframe",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.2/colorshifted-0.7.2.cardframe",
         "bytes": 138103969,
-        "sha256": "fe47c6e14c6cfd05dffb4ade6cfaff5e0b46db6d8227d1154503fb935401fe55"
+        "sha256": "90ef97b5e608046379860b07993358a5c189413bb20b33f77407eb77ce1f401b"
       },
       "preview": {
-        "file": "colorshifted-0.7.1.preview.jpeg",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.1/colorshifted-0.7.1.preview.jpeg",
+        "file": "colorshifted-0.7.2.preview.jpeg",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.2/colorshifted-0.7.2.preview.jpeg",
         "bytes": 991816,
         "sha256": "985ceacce2d7cd07edaf0ea1abbfeb917add3a2b0c34c3b0be6bf82e2d3b057f",
         "width": 1632,
@@ -230,7 +230,7 @@
       "slug": "crimson-fang",
       "name": "Crimson Fang",
       "description": "The Crimson Vow showcase frame with an optional extended style, adapted from Investigamer's and WarpDandy's Crimson Fang Proxyshop templates.",
-      "version": "0.7.1",
+      "version": "0.7.2",
       "tags": [
         "Showcase",
         "Innistrad Fang"
@@ -252,14 +252,14 @@
       "contractVersion": "1.29",
       "assetCount": 56,
       "bundle": {
-        "file": "crimson-fang-0.7.1.cardframe",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.1/crimson-fang-0.7.1.cardframe",
+        "file": "crimson-fang-0.7.2.cardframe",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.2/crimson-fang-0.7.2.cardframe",
         "bytes": 98972026,
-        "sha256": "994d3032e7465622600b961a4ad59675957bc3f0052e9c18f7ba6262a5307435"
+        "sha256": "74d88492e1e50891ebefe361d4187b9fd7569c444233e565b7db9a182aecf02b"
       },
       "preview": {
-        "file": "crimson-fang-0.7.1.preview.jpeg",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.1/crimson-fang-0.7.1.preview.jpeg",
+        "file": "crimson-fang-0.7.2.preview.jpeg",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.2/crimson-fang-0.7.2.preview.jpeg",
         "bytes": 972808,
         "sha256": "d8db49d5651c22107c3028241e0981efbeb3a0f4e5851a44e098a4688c9c3b1c",
         "width": 1632,
@@ -272,7 +272,7 @@
       "slug": "double-feature",
       "name": "Double Feature",
       "description": "The Innistrad: Double Feature showcase frame, converted from Investigamer's Proxyshop template.",
-      "version": "0.7.1",
+      "version": "0.7.2",
       "tags": [
         "Showcase",
         "Innistrad Double Feature"
@@ -292,14 +292,14 @@
       "contractVersion": "1.29",
       "assetCount": 42,
       "bundle": {
-        "file": "double-feature-0.7.1.cardframe",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.1/double-feature-0.7.1.cardframe",
+        "file": "double-feature-0.7.2.cardframe",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.2/double-feature-0.7.2.cardframe",
         "bytes": 46289134,
-        "sha256": "f678e71e5359de5cd3e5db7f607ad0daa37b5a37922942a9f75d30d92f9ce1c2"
+        "sha256": "9024bab41e6945988ce213a74e76ed5620607e4db5e8e18129822cd58ffc29c8"
       },
       "preview": {
-        "file": "double-feature-0.7.1.preview.jpeg",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.1/double-feature-0.7.1.preview.jpeg",
+        "file": "double-feature-0.7.2.preview.jpeg",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.2/double-feature-0.7.2.preview.jpeg",
         "bytes": 866605,
         "sha256": "1bf731bd17480a40dd13a1ee9408fecc6411fd2b66d1d79225fad18580eb2d82",
         "width": 1632,
@@ -312,7 +312,7 @@
       "slug": "etched",
       "name": "Etched",
       "description": "Commander Legends' etched showcase, converted from the Proxyshop template by Warpdandy, Kyle of CC and Investigamer.",
-      "version": "0.7.1",
+      "version": "0.7.2",
       "tags": [
         "Showcase",
         "Etched"
@@ -332,14 +332,14 @@
       "contractVersion": "1.29",
       "assetCount": 37,
       "bundle": {
-        "file": "etched-0.7.1.cardframe",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.1/etched-0.7.1.cardframe",
+        "file": "etched-0.7.2.cardframe",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.2/etched-0.7.2.cardframe",
         "bytes": 19828967,
-        "sha256": "57eab8f984bb5b51780c83d563fd96b032e93a0275cca940fe6483860695a3eb"
+        "sha256": "73abebce28ed392bb435b845cc3f3894ee604867e8291fd33b3caae6e0d3d625"
       },
       "preview": {
-        "file": "etched-0.7.1.preview.jpeg",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.1/etched-0.7.1.preview.jpeg",
+        "file": "etched-0.7.2.preview.jpeg",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.2/etched-0.7.2.preview.jpeg",
         "bytes": 801009,
         "sha256": "42e6935cd379c32cf8cdfc4daa78e4cdbde75eb0067f374d245a13cf5df87bc3",
         "width": 1632,
@@ -352,7 +352,7 @@
       "slug": "golden-age",
       "name": "Golden Age",
       "description": "A gilded Art Deco showcase frame with an optional full-art style, converted from WarpDandy's Proxyshop templates.",
-      "version": "0.7.1",
+      "version": "0.7.2",
       "tags": [
         "Showcase",
         "Art Deco",
@@ -373,14 +373,14 @@
       "contractVersion": "1.29",
       "assetCount": 41,
       "bundle": {
-        "file": "golden-age-0.7.1.cardframe",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.1/golden-age-0.7.1.cardframe",
+        "file": "golden-age-0.7.2.cardframe",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.2/golden-age-0.7.2.cardframe",
         "bytes": 65736471,
-        "sha256": "69579ac0b661af36e7d386f7869d2e0203c9abeeccec8aa1bbbe56a57513bbd9"
+        "sha256": "d184c65668999ac258718ef096a5fdcdfb8461aaa8b7837497d89b42ae79982e"
       },
       "preview": {
-        "file": "golden-age-0.7.1.preview.jpeg",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.1/golden-age-0.7.1.preview.jpeg",
+        "file": "golden-age-0.7.2.preview.jpeg",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.2/golden-age-0.7.2.preview.jpeg",
         "bytes": 668726,
         "sha256": "64e805a5f165cc0bb82c4bd30ff93338159ff1f9d7b3d1e7f88d4bbe5d8ebc7c",
         "width": 1632,
@@ -393,7 +393,7 @@
       "slug": "invention",
       "name": "Invention",
       "description": "Kaladesh's Masterpiece Series: Inventions frame in bronze or silver, converted from the Proxyshop template.",
-      "version": "0.7.1",
+      "version": "0.7.2",
       "tags": [
         "Showcase",
         "Kaladesh",
@@ -414,14 +414,14 @@
       "contractVersion": "1.29",
       "assetCount": 38,
       "bundle": {
-        "file": "invention-0.7.1.cardframe",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.1/invention-0.7.1.cardframe",
+        "file": "invention-0.7.2.cardframe",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.2/invention-0.7.2.cardframe",
         "bytes": 95008377,
-        "sha256": "0a590edbb1fa9160d2eba27ed41b9b13febd15ca3826afef2f404c5f96e84c0d"
+        "sha256": "bb4fc0e0a956718ce62881f0972e1a47a05d7b5116cffcf0d200eddf37033173"
       },
       "preview": {
-        "file": "invention-0.7.1.preview.jpeg",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.1/invention-0.7.1.preview.jpeg",
+        "file": "invention-0.7.2.preview.jpeg",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.2/invention-0.7.2.preview.jpeg",
         "bytes": 626626,
         "sha256": "bc664a260a87158c2e33e26c612d5a1d56ddc04f93d0ecf57e3abab4b12f41cd",
         "width": 1632,
@@ -434,7 +434,7 @@
       "slug": "kaldheim",
       "name": "Kaldheim",
       "description": "Kaldheim's Viking showcase frame, converted from FeuerAmeise and Investigamer's Proxyshop template.",
-      "version": "0.7.1",
+      "version": "0.7.2",
       "tags": [
         "Showcase",
         "Kaldheim"
@@ -454,14 +454,14 @@
       "contractVersion": "1.29",
       "assetCount": 32,
       "bundle": {
-        "file": "kaldheim-0.7.1.cardframe",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.1/kaldheim-0.7.1.cardframe",
-        "bytes": 117848477,
-        "sha256": "c342fef64734b435edad386ce5492b693e27a4fb848693c1cbbaec4fa2bbb03e"
+        "file": "kaldheim-0.7.2.cardframe",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.2/kaldheim-0.7.2.cardframe",
+        "bytes": 117848478,
+        "sha256": "6b0f9f2a863229f5d9caba91ecaf99224afd1681f8c054cd1d9d44386780ae2d"
       },
       "preview": {
-        "file": "kaldheim-0.7.1.preview.jpeg",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.1/kaldheim-0.7.1.preview.jpeg",
+        "file": "kaldheim-0.7.2.preview.jpeg",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.2/kaldheim-0.7.2.preview.jpeg",
         "bytes": 782669,
         "sha256": "ce0af7b83ec1a9822d56c6b1e294eadf431e6d161a10b26f3681439631adceb9",
         "width": 1632,
@@ -473,8 +473,8 @@
       "id": "com.github.alex-taxiera.mystical-archive",
       "slug": "mystical-archive",
       "name": "Mystical Archive",
-      "description": "Strixhaven's Mystical Archive showcase frame, converted from WarpDandy's Proxyshop template.",
-      "version": "0.7.1",
+      "description": "Strixhaven's Mystical Archive showcase frame, as printed in 2026 or 2021, converted from WarpDandy's Proxyshop template.",
+      "version": "0.7.2",
       "tags": [
         "Showcase",
         "Strixhaven",
@@ -493,18 +493,18 @@
       },
       "license": "MPL-2.0",
       "contractVersion": "1.29",
-      "assetCount": 16,
+      "assetCount": 25,
       "bundle": {
-        "file": "mystical-archive-0.7.1.cardframe",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.1/mystical-archive-0.7.1.cardframe",
-        "bytes": 72845614,
-        "sha256": "eb5022f1ed70feab643480cc28da9bfb270048c6b47e3b6e3a2d2597e5fd79bb"
+        "file": "mystical-archive-0.7.2.cardframe",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.2/mystical-archive-0.7.2.cardframe",
+        "bytes": 98210925,
+        "sha256": "55c4890012f73435dacde1c6e1d44f6d711c1c5a30d91bfa4ed2356ee21bb829"
       },
       "preview": {
-        "file": "mystical-archive-0.7.1.preview.jpeg",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.1/mystical-archive-0.7.1.preview.jpeg",
-        "bytes": 969062,
-        "sha256": "162bd88c4e952abc6232d43dc6a9cb24a1accf7d2b14331bbf1a4568d15a585b",
+        "file": "mystical-archive-0.7.2.preview.jpeg",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.2/mystical-archive-0.7.2.preview.jpeg",
+        "bytes": 855641,
+        "sha256": "385a5d1ff6dbda7cd2159f03ec9499f2c18e670e38116f7bb7d2efa0dac2c25e",
         "width": 1632,
         "height": 2220
       },
@@ -515,7 +515,7 @@
       "slug": "neon",
       "name": "Neon",
       "description": "Multiverse Legends' neon Kamigawa showcase frame, converted from TorresVisuals' Proxyshop template.",
-      "version": "0.7.1",
+      "version": "0.7.2",
       "tags": [
         "Showcase",
         "Kamigawa",
@@ -536,14 +536,14 @@
       "contractVersion": "1.29",
       "assetCount": 26,
       "bundle": {
-        "file": "neon-0.7.1.cardframe",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.1/neon-0.7.1.cardframe",
+        "file": "neon-0.7.2.cardframe",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.2/neon-0.7.2.cardframe",
         "bytes": 29800860,
-        "sha256": "a89a18b192fc7a52ed6a3dd0acd68312507760c97b844d1e748cf8b4444030a0"
+        "sha256": "ce398b5d7acc1b48015c68fb1910e84a04a3a4916ec9b6b7f0a5a6e70ba79aba"
       },
       "preview": {
-        "file": "neon-0.7.1.preview.jpeg",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.1/neon-0.7.1.preview.jpeg",
+        "file": "neon-0.7.2.preview.jpeg",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.2/neon-0.7.2.preview.jpeg",
         "bytes": 491874,
         "sha256": "7a6a1eac072d2d0c989fdd27c5e59306e58861949a46bccdee383d82dad01f2f",
         "width": 1632,
@@ -556,7 +556,7 @@
       "slug": "neon-extended",
       "name": "Neon Extended",
       "description": "A glowing neon-outline extended-art frame, converted from WarpDandy's Proxyshop template.",
-      "version": "0.7.1",
+      "version": "0.7.2",
       "tags": [
         "Showcase",
         "Extended Art",
@@ -577,14 +577,14 @@
       "contractVersion": "1.29",
       "assetCount": 26,
       "bundle": {
-        "file": "neon-extended-0.7.1.cardframe",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.1/neon-extended-0.7.1.cardframe",
+        "file": "neon-extended-0.7.2.cardframe",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.2/neon-extended-0.7.2.cardframe",
         "bytes": 10807151,
-        "sha256": "bca3ad5b28bd677135571deb857ae713ebf59500936feaebabb5f4d85ba7c4af"
+        "sha256": "29b36b5c6963b2d9b35704dc3d27145ebe7e5e17fea66af11e9d0241068083b8"
       },
       "preview": {
-        "file": "neon-extended-0.7.1.preview.jpeg",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.1/neon-extended-0.7.1.preview.jpeg",
+        "file": "neon-extended-0.7.2.preview.jpeg",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.2/neon-extended-0.7.2.preview.jpeg",
         "bytes": 635310,
         "sha256": "30339c4eacbf523a16b9e489a488b432b6d4a18140f4ae1c5eaee0cf14df0637",
         "width": 1632,
@@ -597,7 +597,7 @@
       "slug": "ninja",
       "name": "Ninja",
       "description": "Kamigawa: Neon Dynasty's Ninja showcase frame with optional glitch and borderless styles, converted from WarpDandy's and TorresVisuals' Proxyshop templates.",
-      "version": "0.7.1",
+      "version": "0.7.2",
       "tags": [
         "Showcase",
         "Kamigawa",
@@ -618,14 +618,14 @@
       "contractVersion": "1.29",
       "assetCount": 69,
       "bundle": {
-        "file": "ninja-0.7.1.cardframe",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.1/ninja-0.7.1.cardframe",
+        "file": "ninja-0.7.2.cardframe",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.2/ninja-0.7.2.cardframe",
         "bytes": 96326265,
-        "sha256": "ef30541d99b3f4b8ac1c832a97f87e611611e4957635ff23e240decbc29ffbd9"
+        "sha256": "9ae7a2c99585b576524e274076f527dc8db576b8a0dbf071f47bfdfb8e2070f1"
       },
       "preview": {
-        "file": "ninja-0.7.1.preview.jpeg",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.1/ninja-0.7.1.preview.jpeg",
+        "file": "ninja-0.7.2.preview.jpeg",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.2/ninja-0.7.2.preview.jpeg",
         "bytes": 630251,
         "sha256": "5e4b6eab9af324b7f35eb370dc20c021ddd62f7a785a0d233f52f77557fb156b",
         "width": 1632,
@@ -638,7 +638,7 @@
       "slug": "phyrexian",
       "name": "Phyrexian",
       "description": "The Phyrexian Secret Lair showcase frame, converted from Investigamer's Proxyshop template.",
-      "version": "0.7.1",
+      "version": "0.7.2",
       "tags": [
         "Showcase",
         "Phyrexian"
@@ -658,14 +658,14 @@
       "contractVersion": "1.29",
       "assetCount": 31,
       "bundle": {
-        "file": "phyrexian-0.7.1.cardframe",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.1/phyrexian-0.7.1.cardframe",
+        "file": "phyrexian-0.7.2.cardframe",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.2/phyrexian-0.7.2.cardframe",
         "bytes": 107827110,
-        "sha256": "bf5c9d04aa4ef555b28d48b9781c9e35bc5ab7d91e6cf532c493ee724549b6f1"
+        "sha256": "b018e150e55f03618c41bf772be3afcf923183dc7848d33da2b6200ea7c92070"
       },
       "preview": {
-        "file": "phyrexian-0.7.1.preview.jpeg",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.1/phyrexian-0.7.1.preview.jpeg",
+        "file": "phyrexian-0.7.2.preview.jpeg",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.2/phyrexian-0.7.2.preview.jpeg",
         "bytes": 896949,
         "sha256": "117cfd1842dc86697f9d3dc5d33fb8c6688b29dfce83a1693be1cff04407c87e",
         "width": 1632,
@@ -678,7 +678,7 @@
       "slug": "samurai",
       "name": "Samurai",
       "description": "Kamigawa: Neon Dynasty's Samurai showcase frame, converted from WarpDandy's Proxyshop template.",
-      "version": "0.7.1",
+      "version": "0.7.2",
       "tags": [
         "Showcase",
         "Kamigawa",
@@ -699,14 +699,14 @@
       "contractVersion": "1.29",
       "assetCount": 29,
       "bundle": {
-        "file": "samurai-0.7.1.cardframe",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.1/samurai-0.7.1.cardframe",
+        "file": "samurai-0.7.2.cardframe",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.2/samurai-0.7.2.cardframe",
         "bytes": 29625755,
-        "sha256": "21cac0173cd2076628e77606dbd298549045be9a30446ce56079532dee016802"
+        "sha256": "094949708c202be922fc49063a3f646331a69e005a575f04641b6b5d21a395ae"
       },
       "preview": {
-        "file": "samurai-0.7.1.preview.jpeg",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.1/samurai-0.7.1.preview.jpeg",
+        "file": "samurai-0.7.2.preview.jpeg",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.2/samurai-0.7.2.preview.jpeg",
         "bytes": 621196,
         "sha256": "0c688c398720c8e3b815ca1198b8270bdf990722a722f8c65b6dac1788f0b5c8",
         "width": 1632,
@@ -719,7 +719,7 @@
       "slug": "sketch",
       "name": "Sketch",
       "description": "Modern Horizons 2's Sketch showcase frame, converted from Nelynes and Investigamer's Proxyshop template.",
-      "version": "0.7.1",
+      "version": "0.7.2",
       "tags": [
         "Showcase",
         "Modern Horizons 2",
@@ -740,14 +740,14 @@
       "contractVersion": "1.29",
       "assetCount": 33,
       "bundle": {
-        "file": "sketch-0.7.1.cardframe",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.1/sketch-0.7.1.cardframe",
+        "file": "sketch-0.7.2.cardframe",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.2/sketch-0.7.2.cardframe",
         "bytes": 65245131,
-        "sha256": "b224f042e9a1e7b0f8a1ba0817fa5fa9be5d6eb12c24c1937701fdf899d00fa6"
+        "sha256": "4bdb26b70fe2c7f0a4ea072e8098439d4d8aff8b44b0bbed9382e8b538ddaafe"
       },
       "preview": {
-        "file": "sketch-0.7.1.preview.jpeg",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.1/sketch-0.7.1.preview.jpeg",
+        "file": "sketch-0.7.2.preview.jpeg",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.2/sketch-0.7.2.preview.jpeg",
         "bytes": 771231,
         "sha256": "3f5c534fd1e3d53c0e9013e0d6a83588ef8fb8505264816f0ffc766fb29618dc",
         "width": 1632,
@@ -760,7 +760,7 @@
       "slug": "skyscraper",
       "name": "Skyscraper",
       "description": "Streets of New Capenna's Skyscraper showcase frame, converted from WarpDandy's Proxyshop template.",
-      "version": "0.7.1",
+      "version": "0.7.2",
       "tags": [
         "Showcase",
         "Streets of New Capenna"
@@ -780,14 +780,14 @@
       "contractVersion": "1.29",
       "assetCount": 23,
       "bundle": {
-        "file": "skyscraper-0.7.1.cardframe",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.1/skyscraper-0.7.1.cardframe",
+        "file": "skyscraper-0.7.2.cardframe",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.2/skyscraper-0.7.2.cardframe",
         "bytes": 36184640,
-        "sha256": "7b23cee225b2a0c42084d3f688de36066ff737b223ff8c9eaf45dddb0349db74"
+        "sha256": "dc7af48232628e45eb153c2c5757d75b18d4b6454f5f5552e323192e1d76ba34"
       },
       "preview": {
-        "file": "skyscraper-0.7.1.preview.jpeg",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.1/skyscraper-0.7.1.preview.jpeg",
+        "file": "skyscraper-0.7.2.preview.jpeg",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.2/skyscraper-0.7.2.preview.jpeg",
         "bytes": 593303,
         "sha256": "5ce7d55419229ddaf00fd7dd96fb5883bab3dc84269329fd4fce54625f9a61c6",
         "width": 1632,
@@ -800,7 +800,7 @@
       "slug": "stained-glass",
       "name": "Stained Glass",
       "description": "Dominaria United's stained-glass showcase frame, converted from TorresVisuals' Proxyshop template.",
-      "version": "0.7.1",
+      "version": "0.7.2",
       "tags": [
         "Showcase",
         "Dominaria United",
@@ -821,14 +821,14 @@
       "contractVersion": "1.29",
       "assetCount": 25,
       "bundle": {
-        "file": "stained-glass-0.7.1.cardframe",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.1/stained-glass-0.7.1.cardframe",
+        "file": "stained-glass-0.7.2.cardframe",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.2/stained-glass-0.7.2.cardframe",
         "bytes": 24328086,
-        "sha256": "35eea485d046bf451bb9bf71dc1a84f4f8b7482a85998790b68e7bbb391349cf"
+        "sha256": "816e9a0f5b9bdd3f0fb420518247df457808ddea1c7e9d5f76a8b3f3b5985082"
       },
       "preview": {
-        "file": "stained-glass-0.7.1.preview.jpeg",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.1/stained-glass-0.7.1.preview.jpeg",
+        "file": "stained-glass-0.7.2.preview.jpeg",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.2/stained-glass-0.7.2.preview.jpeg",
         "bytes": 700936,
         "sha256": "e4c50d2b3bdfd11378f8791718d861fb41b9846424d3765414e959004cce0d2d",
         "width": 1632,
@@ -841,7 +841,7 @@
       "slug": "stardew-valley",
       "name": "Stardew Valley",
       "description": "The Stardew Valley Secret lair showcase frame. Font: \"Stardew Valley\" by RRDome.",
-      "version": "0.7.1",
+      "version": "0.7.2",
       "tags": [
         "Showcase",
         "Stardew Valley"
@@ -861,14 +861,14 @@
       "contractVersion": "1.29",
       "assetCount": 12,
       "bundle": {
-        "file": "stardew-valley-0.7.1.cardframe",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.1/stardew-valley-0.7.1.cardframe",
+        "file": "stardew-valley-0.7.2.cardframe",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.2/stardew-valley-0.7.2.cardframe",
         "bytes": 529992,
-        "sha256": "fd8ee91cf0a85e8d877c1f560cb7c322dcbe6ed664a5ceeee09df802cd7d9ccf"
+        "sha256": "a83db5587609ae15f622d9f5571559ce094c1cdd43a06ef6ee22cdf28b2d4829"
       },
       "preview": {
-        "file": "stardew-valley-0.7.1.preview.jpeg",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.1/stardew-valley-0.7.1.preview.jpeg",
+        "file": "stardew-valley-0.7.2.preview.jpeg",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.2/stardew-valley-0.7.2.preview.jpeg",
         "bytes": 305362,
         "sha256": "d75f1dca76d4a7887618e9388300ebef7e836d2c09ae6d4ce242b0885efb8a3a",
         "width": 1632,
@@ -881,7 +881,7 @@
       "slug": "tardis",
       "name": "Tardis",
       "description": "Doctor Who's TARDIS showcase frame, converted from WarpDandy's Proxyshop template.",
-      "version": "0.7.1",
+      "version": "0.7.2",
       "tags": [
         "Showcase",
         "Doctor Who",
@@ -902,14 +902,14 @@
       "contractVersion": "1.29",
       "assetCount": 21,
       "bundle": {
-        "file": "tardis-0.7.1.cardframe",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.1/tardis-0.7.1.cardframe",
+        "file": "tardis-0.7.2.cardframe",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.2/tardis-0.7.2.cardframe",
         "bytes": 15968621,
-        "sha256": "bd220cfc946516db7f69f336e40e536b98388109693c7eec39cad8ece6d794cd"
+        "sha256": "02ab58a41682d261e3eea700ca1713f14d8b4eba953fbca64aa4eabdfa6f9d01"
       },
       "preview": {
-        "file": "tardis-0.7.1.preview.jpeg",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.1/tardis-0.7.1.preview.jpeg",
+        "file": "tardis-0.7.2.preview.jpeg",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.2/tardis-0.7.2.preview.jpeg",
         "bytes": 713544,
         "sha256": "de9cfae672a56299b206b5a66cd298a584d4fac77deba6159d8e0197ecdb5e52",
         "width": 1632,
@@ -960,7 +960,7 @@
       "slug": "expedition-33",
       "name": "Expedition 33",
       "description": "A custom frame inspired by Clair Obscur: Expedition 33. Assets made by TorskeRavn.",
-      "version": "0.7.1",
+      "version": "0.7.2",
       "tags": [
         "Custom"
       ],
@@ -978,14 +978,14 @@
       "contractVersion": "1.29",
       "assetCount": 13,
       "bundle": {
-        "file": "expedition-33-0.7.1.cardframe",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.1/expedition-33-0.7.1.cardframe",
+        "file": "expedition-33-0.7.2.cardframe",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.2/expedition-33-0.7.2.cardframe",
         "bytes": 77073874,
-        "sha256": "825c95217c91a689adfa4adddcb1fffcd8c97ce9014e46eb1fd21b140676285e"
+        "sha256": "347217de325bbc016384e4870313c6803b38fab2b1c5c9e43ebdc3f9e627556a"
       },
       "preview": {
-        "file": "expedition-33-0.7.1.preview.png",
-        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.1/expedition-33-0.7.1.preview.png",
+        "file": "expedition-33-0.7.2.preview.png",
+        "url": "https://github.com/alex-taxiera/cardanvil-frames/releases/download/v0.7.2/expedition-33-0.7.2.preview.png",
         "bytes": 21702244,
         "sha256": "347da7a70fe7b38bbfcb8b50ac3caaa98df09fc62ee4f7087449e95ee27363b4",
         "width": 2976,
