@@ -147,3 +147,36 @@ test("an entry belongs at the path its repository names", () => {
   assert.ok(misplaced);
   assert.match(misplaced.message, /belongs at/);
 });
+
+const variant = (url: string) => ({
+  key: "extended",
+  name: "Parchment Extended",
+  description: "A fixture",
+  tags: [],
+  layouts: ["normal"],
+  preview: {
+    file: "parchment-1.0.0.extended.preview.jpg",
+    bytes: 512,
+    sha256: "c".repeat(64),
+    url,
+  },
+});
+
+test("a frame's variants are kept, for the app to list", () => {
+  const variants = [variant(`${BASE}/parchment-1.0.0.extended.preview.jpg`)];
+  const { problems, index: parsed } = checkIndex(
+    REPO,
+    "f.json",
+    index({ variants }),
+  );
+  assert.deepEqual(problems, []);
+  assert.deepEqual(parsed?.frames[0]?.variants, variants);
+});
+
+test("a variant's preview must come from the repository's own releases", () => {
+  const variants = [variant("https://example.com/preview.jpg")];
+  assert.match(
+    messages(index({ variants })).join(),
+    /preview of Parchment Extended is not published by/,
+  );
+});

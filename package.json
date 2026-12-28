@@ -23,7 +23,7 @@
     "prepare": "husky"
   },
   "dependencies": {
-    "@cardanvil/frame-kit": "^0.3.1",
+    "@cardanvil/frame-kit": "^0.18.0",
     "zod": "^4.4.3"
   },
   "devDependencies": {

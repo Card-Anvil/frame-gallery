@@ -45,6 +45,11 @@ build step.
   `scripts/fetchIndex.ts`. Keep that split — it is what makes the rules testable.
 - **Parse indexes with `@cardanvil/frame-kit`'s own schema**, never a local
   re-declaration. It imports Vite dynamically, so it works in plain Node.
+- **The refresh keeps frame-kit current.** Before reading any index, it moves to
+  the newest version and commits that to `main`, once the typecheck and tests
+  pass on it. If they don't, the gallery is still refreshed on the version it
+  had, and the run fails to say so: fix it in a pull request. An old frame-kit
+  drops whatever a newer one added to an index, without an error.
 - `gallery.json` is **generated**. Never hand-edit it; run `pnpm aggregate`.
 
 ## Listing from an issue
