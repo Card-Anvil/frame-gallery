@@ -2,27 +2,27 @@
   "app": "card-anvil",
   "kind": "frame-gallery",
   "formatVersion": 1,
-  "generatedAt": "2026-12-28T06:08:59.448Z",
+  "generatedAt": "2026-12-28T06:55:58.449Z",
   "sources": [
     {
       "repository": "alex-taxiera/cardanvil-frames",
       "state": "ok",
       "indexUrl": "https://github.com/alex-taxiera/cardanvil-frames/releases/latest/download/frame-index.json",
-      "lastCheckedAt": "2026-12-28T06:08:59.448Z",
+      "lastCheckedAt": "2026-12-28T06:55:58.449Z",
       "consecutiveFailures": 0
     },
     {
       "repository": "AModSoul/cardanvil-frames-amodsoul",
       "state": "ok",
       "indexUrl": "https://github.com/AModSoul/cardanvil-frames-amodsoul/releases/latest/download/frame-index.json",
-      "lastCheckedAt": "2026-12-28T06:08:59.448Z",
+      "lastCheckedAt": "2026-12-28T06:55:58.449Z",
       "consecutiveFailures": 0
     },
     {
       "repository": "Card-Anvil/frame-template",
       "state": "ok",
       "indexUrl": "https://github.com/Card-Anvil/frame-template/releases/latest/download/frame-index.json",
-      "lastCheckedAt": "2026-12-28T06:08:59.448Z",
+      "lastCheckedAt": "2026-12-28T06:55:58.449Z",
       "consecutiveFailures": 0
     }
   ],
@@ -918,11 +918,52 @@
       "repository": "alex-taxiera/cardanvil-frames"
     },
     {
+      "id": "com.github.amodsoul.minimalist",
+      "slug": "minimalist",
+      "name": "Minimalist",
+      "description": "Full-art frame with a fading text area and outline mana. Adapted from Trix Are For Scoot's Minimalist Proxyshop template.",
+      "version": "1.2.1",
+      "tags": [
+        "Custom",
+        "Full Art"
+      ],
+      "layouts": [
+        "normal",
+        "normal_planeswalker",
+        "token"
+      ],
+      "canvas": {
+        "width": 3264,
+        "height": 4440
+      },
+      "author": {
+        "name": "AModSoul"
+      },
+      "license": "CC-BY-4.0",
+      "contractVersion": "1.43",
+      "assetCount": 10,
+      "bundle": {
+        "file": "minimalist-1.2.1.cardframe",
+        "url": "https://github.com/AModSoul/cardanvil-frames-amodsoul/releases/download/v1.2.1/minimalist-1.2.1.cardframe",
+        "bytes": 819858,
+        "sha256": "609bb3ad0700c2cb2a6febf1a2a3a3b758caeba940985c558f699e6ae5adae87"
+      },
+      "preview": {
+        "file": "minimalist-1.2.1.preview.png",
+        "url": "https://github.com/AModSoul/cardanvil-frames-amodsoul/releases/download/v1.2.1/minimalist-1.2.1.preview.png",
+        "bytes": 703846,
+        "sha256": "5dc143d6895b3e77eacd7de33e2bd8b3c5acacda6606b7fd381f93f9ffa044f7",
+        "width": 600,
+        "height": 816
+      },
+      "repository": "AModSoul/cardanvil-frames-amodsoul"
+    },
+    {
       "id": "com.github.amodsoul.sculptor-s-stronghold",
       "slug": "sculptor-s-stronghold",
       "name": "Sculptor's Stronghold",
       "description": "Sculptor's Stronghold frame from FRA.",
-      "version": "1.1.0",
+      "version": "1.2.1",
       "tags": [
         "Custom"
       ],
@@ -940,14 +981,14 @@
       "contractVersion": "1.43",
       "assetCount": 17,
       "bundle": {
-        "file": "sculptor-s-stronghold-1.1.0.cardframe",
-        "url": "https://github.com/AModSoul/cardanvil-frames-amodsoul/releases/download/v1.1.0/sculptor-s-stronghold-1.1.0.cardframe",
+        "file": "sculptor-s-stronghold-1.2.1.cardframe",
+        "url": "https://github.com/AModSoul/cardanvil-frames-amodsoul/releases/download/v1.2.1/sculptor-s-stronghold-1.2.1.cardframe",
         "bytes": 94518567,
-        "sha256": "16903a3c8c1f502394bf74b6d8f6c40e592e5fed5e27977aaad7cd6ca03ff5d8"
+        "sha256": "9c39a0760dbddcde9d50ecc1757146ca458708617fe1a6d7047096db20b0bd2d"
       },
       "preview": {
-        "file": "sculptor-s-stronghold-1.1.0.preview.png",
-        "url": "https://github.com/AModSoul/cardanvil-frames-amodsoul/releases/download/v1.1.0/sculptor-s-stronghold-1.1.0.preview.png",
+        "file": "sculptor-s-stronghold-1.2.1.preview.png",
+        "url": "https://github.com/AModSoul/cardanvil-frames-amodsoul/releases/download/v1.2.1/sculptor-s-stronghold-1.2.1.preview.png",
         "bytes": 835623,
         "sha256": "b9d4eab3cf868f13348b692757acb8c7e4e31dff259efa952165c1ca9dcd0c60",
         "width": 600,
@@ -960,7 +1001,7 @@
       "slug": "universes-beyond",
       "name": "Universes Beyond",
       "description": "The frame of cards from other worlds, for ordinary cards, planeswalkers, tokens, sagas, double-faced and split cards, and more.",
-      "version": "1.1.0",
+      "version": "1.2.1",
       "tags": [
         "Universes Beyond"
       ],
@@ -1005,14 +1046,14 @@
       "contractVersion": "1.43",
       "assetCount": 1226,
       "bundle": {
-        "file": "universes-beyond-1.1.0.cardframe",
-        "url": "https://github.com/AModSoul/cardanvil-frames-amodsoul/releases/download/v1.1.0/universes-beyond-1.1.0.cardframe",
-        "bytes": 404292036,
-        "sha256": "200e7dbdb76a0743fca1c9b112362e27163ababf015f84fa054e710562c9e404"
+        "file": "universes-beyond-1.2.1.cardframe",
+        "url": "https://github.com/AModSoul/cardanvil-frames-amodsoul/releases/download/v1.2.1/universes-beyond-1.2.1.cardframe",
+        "bytes": 404239007,
+        "sha256": "55816ad6000259d232eb231a8ebfc87e7c18e1363d7270e0db1c98ae3dcd8edb"
       },
       "preview": {
-        "file": "universes-beyond-1.1.0.preview.jpg",
-        "url": "https://github.com/AModSoul/cardanvil-frames-amodsoul/releases/download/v1.1.0/universes-beyond-1.1.0.preview.jpg",
+        "file": "universes-beyond-1.2.1.preview.jpg",
+        "url": "https://github.com/AModSoul/cardanvil-frames-amodsoul/releases/download/v1.2.1/universes-beyond-1.2.1.preview.jpg",
         "bytes": 146209,
         "sha256": "4c9de05fa88337f34a80b4209df4d808dc85f124497de84a0bd6f3d7c7a2b8af",
         "width": 600,
@@ -1043,8 +1084,8 @@
             "transform_planeswalker"
           ],
           "preview": {
-            "file": "universes-beyond-1.1.0.extended.preview.jpg",
-            "url": "https://github.com/AModSoul/cardanvil-frames-amodsoul/releases/download/v1.1.0/universes-beyond-1.1.0.extended.preview.jpg",
+            "file": "universes-beyond-1.2.1.extended.preview.jpg",
+            "url": "https://github.com/AModSoul/cardanvil-frames-amodsoul/releases/download/v1.2.1/universes-beyond-1.2.1.extended.preview.jpg",
             "bytes": 122275,
             "sha256": "474e5b52e4273390631985463b53d5c37efa4d9be6068dba6cb07a4d766f8685",
             "width": 600,
@@ -1090,8 +1131,8 @@
             "transform_planeswalker"
           ],
           "preview": {
-            "file": "universes-beyond-1.1.0.oversized.preview.jpg",
-            "url": "https://github.com/AModSoul/cardanvil-frames-amodsoul/releases/download/v1.1.0/universes-beyond-1.1.0.oversized.preview.jpg",
+            "file": "universes-beyond-1.2.1.oversized.preview.jpg",
+            "url": "https://github.com/AModSoul/cardanvil-frames-amodsoul/releases/download/v1.2.1/universes-beyond-1.2.1.oversized.preview.jpg",
             "bytes": 142580,
             "sha256": "23801c9df82e1ebf6c1de3d43710f6cd135efdafa3a0358773612aff98c16e17",
             "width": 600,
@@ -1144,7 +1185,7 @@
       "slug": "dragon-hoard",
       "name": "Dragon Hoard",
       "description": "Dragon Hoard Showcase frame from HOB.",
-      "version": "1.1.0",
+      "version": "1.2.1",
       "tags": [
         "Showcase"
       ],
@@ -1162,14 +1203,14 @@
       "contractVersion": "1.43",
       "assetCount": 18,
       "bundle": {
-        "file": "dragon-hoard-1.1.0.cardframe",
-        "url": "https://github.com/AModSoul/cardanvil-frames-amodsoul/releases/download/v1.1.0/dragon-hoard-1.1.0.cardframe",
+        "file": "dragon-hoard-1.2.1.cardframe",
+        "url": "https://github.com/AModSoul/cardanvil-frames-amodsoul/releases/download/v1.2.1/dragon-hoard-1.2.1.cardframe",
         "bytes": 111196390,
-        "sha256": "c6855f1ed9edc862f326d26556fe047a0f1d6fb093cc64957974fc35b364d58f"
+        "sha256": "c03f938a8c24debcb870a475d39660834d3e8ce1381ddd6111228a9865143083"
       },
       "preview": {
-        "file": "dragon-hoard-1.1.0.preview.png",
-        "url": "https://github.com/AModSoul/cardanvil-frames-amodsoul/releases/download/v1.1.0/dragon-hoard-1.1.0.preview.png",
+        "file": "dragon-hoard-1.2.1.preview.png",
+        "url": "https://github.com/AModSoul/cardanvil-frames-amodsoul/releases/download/v1.2.1/dragon-hoard-1.2.1.preview.png",
         "bytes": 810249,
         "sha256": "2ae8c2790169f3b011a40e3d82c8fc0d315f6c1dc080ff1b75f7aab68402bcbe",
         "width": 600,
