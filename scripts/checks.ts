@@ -81,10 +81,15 @@ export function checkIndex(
 
     // A listing points at an author's own releases and nowhere else. Without
     // this, an entry could name one repository and serve bytes from another.
-    for (const [what, url] of [
+    const downloads: [what: string, url: string | undefined][] = [
       ["bundle", frame.bundle.url],
       ["preview", frame.preview.url],
-    ] as const) {
+      ...(frame.variants ?? []).map((variant): [string, string | undefined] => [
+        `preview of ${variant.name}`,
+        variant.preview.url,
+      ]),
+    ];
+    for (const [what, url] of downloads) {
       if (url === undefined) {
         say(
           `${named}: the index has no ${what} URL — build with --repository and --tag`,

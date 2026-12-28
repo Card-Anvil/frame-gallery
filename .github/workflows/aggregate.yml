@@ -36,6 +36,36 @@ jobs:
 
       - run: pnpm install --frozen-lockfile
 
+      # An index is read with frame-kit's own schema, which leaves out what it
+      # doesn't know: on an old one, whatever a newer one added to an index goes
+      # missing from the gallery. So move to the newest before reading any. If
+      # that fails, this refresh goes on with the one it had, and the last step
+      # fails the run.
+      - name: Move to the newest frame-kit
+        id: frame-kit
+        continue-on-error: true
+        run: |
+          set -euo pipefail
+          package=@cardanvil/frame-kit
+          have=$(jq -r --arg p "$package" '.dependencies[$p] | ltrimstr("^")' package.json)
+          newest=$(npm view "$package" version)
+          if [ "$have" = "$newest" ]; then
+            echo "Already on $newest."
+            exit 0
+          fi
+          echo "$have -> $newest"
+          if pnpm add "$package@^$newest" && pnpm run typecheck && pnpm run test; then
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add package.json pnpm-lock.yaml
+            git commit -m "build(deps): move to frame-kit $newest"
+            git push
+            exit 0
+          fi
+          git checkout -- package.json pnpm-lock.yaml
+          pnpm install --frozen-lockfile
+          exit 1
+
       - name: Rebuild the gallery
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -53,3 +83,9 @@ jobs:
           git add gallery.json
           git commit -m "chore: refresh the gallery"
           git push
+
+      - name: Say so if frame-kit couldn't be updated
+        if: steps.frame-kit.outcome == 'failure'
+        run: |
+          echo "::error::The gallery is refreshed, but couldn't move to the newest frame-kit. See that step's log."
+          exit 1
