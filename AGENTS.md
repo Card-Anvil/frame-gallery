@@ -11,11 +11,11 @@ The list of repositories whose frames appear in Card Anvil's Frame Gallery.
 fetches each one's `frame-index.json` and merges them into `gallery.json`, which
 Card Anvil reads.
 
-| Repo                                                                      | Role                                                                                                            |
-| ------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
-| [Card-Anvil/frames](https://github.com/Card-Anvil/frames)                 | The frame contract and the frames built into the app. **Never listed here** — those frames ship with Card Anvil |
-| [Card-Anvil/frame-template](https://github.com/Card-Anvil/frame-template) | What an author starts from                                                                                      |
-| This repo                                                                 | Which repositories the gallery shows                                                                            |
+| Repo                                                      | Role                                                                                                                                                                |
+| --------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Card-Anvil/frames](https://github.com/Card-Anvil/frames) | The frame contract and the frames built into the app. **Never listed here** — those frames ship with Card Anvil                                                     |
+| [Frame Studio](https://cardanvil.com/frame-studio)        | What an author starts from: the desktop app in Card-Anvil/frames makes a repository of frames and publishes them. It replaced the retired Card-Anvil/frame-template |
+| This repo                                                 | Which repositories the gallery shows                                                                                                                                |
 
 ## Commands
 
