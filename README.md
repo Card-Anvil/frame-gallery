@@ -9,9 +9,8 @@ them, you update them, and deleting your release removes them from the gallery.
 
 ## Listing your frames
 
-1. **Publish a release.** If you started from
-   [frame-template](https://github.com/Card-Anvil/frame-template), that is
-   **Actions → Release frames → Run workflow**. It builds a `.cardframe` per
+1. **Publish a release.** If [Frame Studio](https://cardanvil.com/frame-studio)
+   made your repository, that is **Actions → Release frames → Run workflow**. It builds a `.cardframe` per
    frame plus a `frame-index.json` describing the set, which is the file this
    gallery reads.
 2. **Ask to be listed.** Either way works, and both end in the same pull
